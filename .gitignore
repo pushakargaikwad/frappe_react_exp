@@ -53,3 +53,7 @@ jspm_packages/
 
 # Aider AI Chat
 .aider*
+
+# ignoring the build files. they will be generated during build install
+frappe_react_exp/www/frappe_react_exp.html
+frappe_react_exp/public/frontend/
