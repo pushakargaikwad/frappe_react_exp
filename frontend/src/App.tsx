@@ -1,18 +1,22 @@
 import { useState } from "react";
 import reactLogo from "./assets/react.svg";
 import "./App.css";
-import { FrappeProvider } from "frappe-react-sdk";
+import { FrappeProvider, useFrappeGetDocList } from "frappe-react-sdk";
 function App() {
   const [count, setCount] = useState(0);
 
   return (
     <div className="App">
-      <FrappeProvider>
+      <FrappeProvider
+        socketPort={import.meta.env.VITE_SOCKET_PORT}
+        siteName={import.meta.env.VITE_SITE_NAME}
+      >
         <div>
           <div>
             <a href="https://vitejs.dev" target="_blank">
               <img src="/vite.svg" className="logo" alt="Vite logo" />
             </a>
+            <TestComponent />
             <a href="https://reactjs.org" target="_blank">
               <img src={reactLogo} className="logo react" alt="React logo" />
             </a>
@@ -34,5 +38,10 @@ function App() {
     </div>
   );
 }
+
+const TestComponent = () => {
+  const { data } = useFrappeGetDocList("User");
+  return <div />;
+};
 
 export default App;
