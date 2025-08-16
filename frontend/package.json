@@ -8,7 +8,7 @@
     "build": "vite build --base=/assets/frappe_react_exp/frontend/ && yarn copy-html-entry",
     "lint": "eslint .",
     "preview": "vite preview",
-    "copy-html-entry": "cp ../frappe_react_exp/public/frontend/index.html ../frappe_react_exp/www/frontend.html"
+    "copy-html-entry": "cp ../frappe_react_exp/public/frontend/index.html ../frappe_react_exp/www/frappe_react_exp.html"
   },
   "dependencies": {
     "frappe-react-sdk": "^1.12.0",
