@@ -11,5 +11,12 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "@react-three/handle": "^6.6.26",
+    "@react-three/uikit-default": "^0.8.21"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.1"
+  }
 }
